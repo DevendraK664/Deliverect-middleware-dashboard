@@ -1,0 +1,18 @@
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+  before_script:
+    - mkdir -p ~/.ssh
+    - ssh-keyscan 10.80.10.55 >> ~/.ssh/known_hosts
+  script:
+    - |
+      ssh gitlab-runner@10.80.10.55 "
+        cd /opt/dms-payment-portal/ &&
+        git pull origin develop &&
+        docker compose build &&
+        docker compose up -d
+      "
+  only:
+    - develop

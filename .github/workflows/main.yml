@@ -1,0 +1,26 @@
+name: Deploy to Config Manager
+
+on:
+  push:
+    branches:
+      - develop
+
+jobs:
+  deploy:
+    runs-on:
+      group: on-premise
+      labels: [self-hosted, linux, X64]
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Force Rebuild and Deploy to Config Manager Server
+        run: |
+          ssh -o StrictHostKeyChecking=no github-runner@10.80.10.55 << 'EOF'
+            cd /opt/DMS-Payment-Portal/
+            git pull origin develop
+            docker compose down --remove-orphans
+            docker compose build --no-cache
+            docker compose up -d
+          EOF

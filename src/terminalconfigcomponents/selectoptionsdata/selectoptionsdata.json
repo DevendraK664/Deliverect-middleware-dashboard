@@ -1,0 +1,72 @@
+{
+  "enableDisableOptions": [
+    { "label": "Enabled", "value": true },
+    { "label": "Disabled", "value": false }
+  ],
+
+  "activeInactiveOptions": [
+    { "label": "Active", "value": "Active" },
+    { "label": "Inactive", "value": "Inactive" }
+  ],
+
+  "terminalConfig": {
+      "terminalMode": [
+        { "label": "Retail", "value": "Retail" },
+        { "label": "Fuel", "value": "Fuel" }
+      ],
+    "txnFlowMode": [
+      { "label": "Normal", "value": "Normal" },
+      { "label": "Multicurrency", "value": "Multicurrency" }
+    ],
+    "recieptPrintMode": [
+      { "label": "No Receipt", "value": "No Receipt" },
+      { "label": "Merchant Receipt", "value": "Merchant Receipt" },
+      { "label": "All Receipts", "value": "All Receipts" }
+    ],
+    "ecrMode": [
+      { "label": "ECR", "value": "ECR" },
+      { "label": "ECR Direct", "value": "ECR Direct" }
+    ]
+  },
+  "hostConfig": {
+    "manualMode": [
+      { "label": "Normal Mode", "value": "Normal Mode" },
+      { "label": "Only Manual Mode Enabled", "value": "Only Manual Mode Enabled" },
+      { "label": "Only Manual Mode Disabled", "value": "Only Manual Mode Disabled" }
+    ],
+    "hostType": [
+      { "label": "Host Type C", "value": "Host Type C" },
+      { "label": "Host Type S", "value": "Host Type S" }
+    ],
+    "settleOption": [
+      { "label": "Normal", "value": "Normal" },
+      { "label": "Auto Settle", "value": "Auto Settle" }
+    ]
+  },
+  "cardConfig": {
+    "cardScheme": [
+      { "label": "Visa", "value": "Visa" },
+      { "label": "Mastercard", "value": "Mastercard" },
+      { "label": "Unionpay", "value": "Unionpay" },
+      { "label": "JCB", "value": "JCB" },
+      { "label": "Amex", "value": "Amex" }
+    ],
+    "fuelLogic": [
+      { "label": "Logic 1", "value": "Logic 1" },
+      { "label": "Logic 2", "value": "Logic 2" }
+    ]
+  },
+  "emvConfig": {
+    "emvScheme": [
+      { "label": "Visa", "value": "Visa" },
+      { "label": "Mastercard", "value": "Mastercard" },
+      { "label": "VSDC", "value": "VSDC" },
+      { "label": "JCB", "value": "JCB" },
+      { "label": "Amex", "value": "Amex" },
+      { "label": "UPD", "value": "UPD" },
+      { "label": "UPC", "value": "UPC" },
+      { "label": "UPQ", "value": "UPQ" },
+      { "label": "Diners", "value": "Diners" }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+services:
+  dms-portal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dms-portal
+    ports:
+      - "80:80"
+    restart: always
