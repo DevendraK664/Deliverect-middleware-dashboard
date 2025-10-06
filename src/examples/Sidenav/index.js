@@ -169,7 +169,7 @@ function Sidenav({ color, brand, brandName, routes, ...rest }) {
     } catch {
       /* ignore */
     }
-    console.log('clicked');
+    // console.log('clicked');
     navigate("/login");
   }
   const closeSidenav = () => setMiniSidenav(dispatch, true);
@@ -305,7 +305,7 @@ function Sidenav({ color, brand, brandName, routes, ...rest }) {
               />
             </Link>
           ) : (
-            <NavLink key={key} to={route}>
+            <NavLink key={key} to={route.replace("/*", "")}>
               <SidenavCollapse name={name} icon={icon} active={key === collapseName} />
             </NavLink>
           );
@@ -376,7 +376,7 @@ function Sidenav({ color, brand, brandName, routes, ...rest }) {
         {/*  /!*  </MDTypography>*!/*/}
         {/*  /!*</MDBox>*!/*/}
         {/*</MDBox>*/}
-        <MDBox component={NavLink} to="/" display="flex" alignItems="center">
+        <MDBox component={NavLink} to="/dashboard" display="flex" alignItems="center">
           {brand && <MDBox component="img" src={brand} alt="Brand" width="12rem" />}
           {/*<MDBox*/}
           {/*  width={!brandName && "100%"}*/}
@@ -408,7 +408,7 @@ function Sidenav({ color, brand, brandName, routes, ...rest }) {
           lOG OUT
         </MDButton>
       </MDBox>
-      <LogoutTimer  onLogout={logout} token={token} onSessionExtend={onSessionExtend} />
+      <LogoutTimer onLogout={logout} token={token} onSessionExtend={onSessionExtend} />
     </SidenavRoot>
   );
 }

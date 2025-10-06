@@ -111,7 +111,7 @@ const routes = [
     icon: <Icon fontSize="small">dashboard</Icon>,
     // route: "/dashboard",
     // component: <Dashboard />,
-    route: "/dashboard/*", // <-- allow /dashboard and /dashboard/:id
+    route: "/dashboard/*", 
     component: <DashboardRoutes />, // MOUNT THE NESTED ROUTER
     doShowInSidebar: true,
   },

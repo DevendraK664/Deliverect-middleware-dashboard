@@ -1,21 +1,7 @@
 import { useMemo, useState } from "react";
 import PropTypes from "prop-types";
-import {
-  Paper,
-  TableContainer,
-  Table,
-  TableHead,
-  TableRow,
-  TableCell,
-  TableBody,
-  TablePagination,
-  TextField,
-  MenuItem,
-  Select,
-  FormControl,
-  InputLabel,
-  Grid,
-} from "@mui/material";
+import { Paper, TableContainer, Table, TableHead, TableRow, TableCell, TableBody,
+  TablePagination, TextField, MenuItem, Select, FormControl, InputLabel, Grid, } from "@mui/material";
 
 // Creative-Tim MD components for typography/button look & feel
 import MDTypography from "components/MDTypography";
@@ -114,12 +100,19 @@ export default function MerchantTable({
           </colgroup>
           <TableHead>
             <TableRow
+              color="white"
               sx={{
                 "& th": {
-                  bgcolor: "grey.100",
+                  bgcolor: "#2196F3",
+                  color: "common.white",
                   borderBottom: (t) => `1px solid ${t.palette.divider}`,
                   py: 1.25,
                 },
+                paddingBottom: "1px",
+                fontSize: "14px",
+                textTransform: "capitalize",
+                fontWeight: "light",
+                cursor: "pointer",
               }}
             >
               {columns.map((c) => (
@@ -137,7 +130,7 @@ export default function MerchantTable({
                 >
                   <MDTypography
                     variant="button"
-                    color="text"
+                    color="inherit"
                     fontWeight="bold"
                     sx={{ fontSize: 14, textTransform: "none" }}
                   >
@@ -156,7 +149,7 @@ export default function MerchantTable({
               >
                 <MDTypography
                   variant="button"
-                  color="text"
+                  color="inherit"
                   fontWeight="bold"
                   sx={{ fontSize: 14, textTransform: "none" }}
                 >

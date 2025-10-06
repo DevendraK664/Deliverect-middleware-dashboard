@@ -6,12 +6,12 @@ import { parseISO, format as formatDate } from "date-fns";
 import { useState } from "react";
 import PropTypes from "prop-types";
 
-const safeDate = (d) => {
-  if (!d) return "-";
+const safeDate = (date) => {
+  if (!date) return "-";
   try {
-    return formatDate(parseISO(d), "yyyy-MM-dd HH:mm");
+    return formatDate(parseISO(date), "yyyy-MM-dd HH:mm");
   } catch {
-    return String(d);
+    return String(date);
   }
 };
 
@@ -54,7 +54,7 @@ export default function MerchantDetailCard({ merchant, total }) {
           </Stack>
         </Stack>
 
-        <Grid container spacing={2}>
+        <Grid container spacing={2} >
           <Grid item xs={12} md={6} lg={4}>
             <Typography variant="caption" color="text.secondary" sx={{ "&::after": { content: '":"', fontWeight: 800, ml: 0.25 }, }} >
               Decrypted Client ID
